@@ -1,1 +1,0 @@
-Welcome to the project documentation. You'll find setup instructions in [English](https://github.com/FlorianLeChat/Portfolio/wiki/Setup-instructions-(English)) and [French](https://github.com/FlorianLeChat/Portfolio/wiki/Setup-instructions-(French)).
